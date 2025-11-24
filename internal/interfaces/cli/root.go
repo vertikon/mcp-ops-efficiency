@@ -5,9 +5,9 @@ import (
 	"os"
 
 	"github.com/spf13/cobra"
-	"github.com/vertikon/mcp-hulk/internal/interfaces/cli/analytics"
-	"github.com/vertikon/mcp-hulk/internal/interfaces/cli/ci"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-ops-efficiency/internal/interfaces/cli/analytics"
+	"github.com/vertikon/mcp-ops-efficiency/internal/interfaces/cli/ci"
+	"github.com/vertikon/mcp-ops-efficiency/pkg/logger"
 	"go.uber.org/zap"
 )
 
